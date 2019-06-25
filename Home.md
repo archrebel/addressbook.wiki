@@ -18,7 +18,14 @@ This project is structured using standard Maven directory layout. To be a bit mo
 * src and
 * pom.xml. 
 
-**Model** folder contains the UML model of the project, while the **src** contains the source files of the project. 
+**Model** folder contains the UML model of the project, that you can open and edit using the StarUML, while the **src** contains the source files of the project. 
+
+When it comes to organization of the project sources, it is very simple. Everything is placed under the package **com.archetype.addressbook**. Just beneath this root structure, you will find:
+* domain,
+* controllers and 
+* repositories. 
+
+While the domain package contains persistent classes that are described in the section below, controllers and repositories packages contain Spring controllers and Spring Data Repositories respectively. 
 
 # Conceptual Model
 
