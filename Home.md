@@ -32,6 +32,7 @@ At the moment, our application supports different kinds of Contacts:
 
 Each one of these concepts has its attributes, that are rather intuitive and are displayed on the diagram above. 
 
+Every contact may be further qualified using ContactCategory. For instance, Address can be either a home or work address, while a phone number may be either mobile or work or home. 
 
 
 
