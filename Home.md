@@ -12,6 +12,14 @@ For more information about the used tools and approach, please visit [our websit
 
 The addressbook application is a very simple RESTfull service, developed using Spring Boot, Hibernate/JPA, and H2 in-memory database. 
 
+# Project Structure
+This project is structured using standard Maven directory layout. To be a bit more concrete, you will find the following files and directories under the root folder:
+* model,
+* src and
+* pom.xml. 
+
+**Model** folder contains the UML model of the project, while the **src** contains the source files of the project. 
+
 # Conceptual Model
 
 The main concept of the address book is the Person. 
