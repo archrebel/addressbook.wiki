@@ -14,7 +14,24 @@ The addressbook application is a very simple RESTfull service, developed using S
 
 # Conceptual Model
 
-The main concept of the addressbook is the Person. 
+The main concept of the address book is the Person. 
+
+[[images/Addressbook Main.png]]
+
+A Person represents a real-world person and an entry in our address book. The Person has her name and optionally birthday and note. Sometimes it is desirable to add additional qualifiers to the address book entries
+and the organization is one of the most useful ones. 
+
+There could be very different ways to contact persons. For instance, we can make phone calls, send e-mails or send postcards to their home or work addresses. Contact is the base concept for all of these. 
+
+At the moment, our application supports different kinds of Contacts:
+* Phone,
+* Email,
+* Address,
+* Website and 
+* Instant messenger. 
+
+Each one of these concepts has its attributes, that are rather intuitive and are displayed on the diagram above. 
+
 
 
 
